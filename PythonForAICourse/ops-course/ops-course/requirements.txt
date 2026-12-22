@@ -1,0 +1,55 @@
+# From Python to AI Agents — one requirements file for the whole course
+# Target: Python 3.12+ on a CPU-only Linux instance.
+#
+# CPU-only PyTorch: the default PyPI wheel for Linux pulls several GB of CUDA
+# libraries you do not need. Point pip at the CPU wheel index (or your internal
+# mirror of it) when installing:
+#
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#
+# Behind the bank proxy / internal mirror, replace the URL with the mirror path,
+# e.g. --index-url https://artifactory.example.internal/api/pypi/pypi/simple
+
+# --- Notebooks & tooling -----------------------------------------------------
+jupyterlab>=4.2
+ipykernel>=6.29
+nbformat>=5.10
+nbclient>=0.10
+python-dotenv>=1.0
+PyYAML>=6.0
+rich>=13.7
+typer>=0.12
+pytest>=8.0
+
+# --- Day 1: systems, APIs, data models ---------------------------------------
+requests>=2.32
+httpx>=0.27
+pydantic>=2.7
+cryptography>=42.0
+
+# --- Mock lab services (inventory, ticketing, firewall, rehearsal LLM) -------
+fastapi>=0.115
+uvicorn>=0.30
+
+# --- Day 2: data & ML ---------------------------------------------------------
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+matplotlib>=3.8
+torch>=2.4               # install from the CPU wheel index, see note above
+sentence-transformers>=3.0
+
+# --- Day 2: LLMs & agents -----------------------------------------------------
+openai>=1.40
+langchain>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+langchain-ollama>=1.0
+langchain-text-splitters>=1.0
+langgraph>=1.0
+mcp>=1.10
+langchain-mcp-adapters>=0.1
+
+# Tested on: Python 3.13, numpy 2.5, pandas 3.0, scikit-learn 1.9, torch 2.15 (CPU),
+# langchain 1.4, langgraph 1.2, openai 3.42, mcp 1.30, fastapi 0.162.

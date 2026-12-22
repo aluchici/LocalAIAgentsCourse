@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "people": 420,
+  "soc_tickets": 60,
+  "soc_injected": 9,
+  "es_docs": {
+    "logs-auth": 3836,
+    "logs-endpoint": 6566,
+    "logs-proxy": 32422,
+    "logs-email": 872,
+    "alarms-infra": 870,
+    "ai-gateway-logs": 51372,
+    "gpu-metrics": 17280
+  },
+  "kb_docs": 33,
+  "rag_questions": 44,
+  "alarms": 870,
+  "service_desk_tickets": 36,
+  "gateway_log_rows": 51372,
+  "prompt_samples": 2403,
+  "finetune_raw": 1278,
+  "redteam_cases": 25
+}

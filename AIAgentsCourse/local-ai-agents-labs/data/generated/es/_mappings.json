@@ -1,0 +1,75 @@
+{
+  "logs-auth": {
+    "@timestamp": "date",
+    "user.name": "keyword",
+    "source.ip": "ip",
+    "source.geo.country_iso_code": "keyword",
+    "host.name": "keyword",
+    "event.action": "keyword",
+    "event.code": "keyword",
+    "logon.type": "keyword",
+    "user_agent.original": "text",
+    "group.name": "keyword",
+    "target_user.name": "keyword"
+  },
+  "logs-endpoint": {
+    "@timestamp": "date",
+    "host.name": "keyword",
+    "user.name": "keyword",
+    "process.name": "keyword",
+    "process.command_line": "text",
+    "process.parent.name": "keyword",
+    "process.hash.sha256": "keyword"
+  },
+  "logs-proxy": {
+    "@timestamp": "date",
+    "user.name": "keyword",
+    "host.name": "keyword",
+    "destination.domain": "keyword",
+    "url.category": "keyword",
+    "url.path": "text",
+    "network.bytes_out": "long",
+    "network.bytes_in": "long"
+  },
+  "logs-email": {
+    "@timestamp": "date",
+    "email.from.address": "keyword",
+    "email.to.address": "keyword",
+    "email.subject": "text",
+    "event.action": "keyword"
+  },
+  "alarms-infra": {
+    "@timestamp": "date",
+    "ci_id": "keyword",
+    "check": "keyword",
+    "severity": "keyword",
+    "state": "keyword",
+    "message": "text",
+    "source": "keyword"
+  },
+  "kb-docs": {
+    "doc_id": "keyword",
+    "title": "text",
+    "body": "text",
+    "type": "keyword",
+    "allowed_groups": "keyword",
+    "classification": "keyword"
+  },
+  "ai-gateway-logs": {
+    "@timestamp": "date",
+    "user": "keyword",
+    "department": "keyword",
+    "app": "keyword",
+    "model": "keyword",
+    "prompt_tokens": "long",
+    "completion_tokens": "long",
+    "latency_ms": "long",
+    "status": "integer"
+  },
+  "gpu-metrics": {
+    "@timestamp": "date",
+    "gpu_node": "keyword",
+    "gpu_util_pct": "float",
+    "mem_used_gb": "float"
+  }
+}

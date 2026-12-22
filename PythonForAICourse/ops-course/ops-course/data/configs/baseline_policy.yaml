@@ -1,0 +1,26 @@
+required:
+- id: SSH-ONLY
+  pattern: ^\s*transport input ssh\s*$
+  description: VTY lines accept SSH only
+- id: PWD-ENC
+  pattern: ^service password-encryption
+  description: Password encryption enabled
+- id: NTP
+  pattern: '^ntp server '
+  description: At least one NTP server
+- id: SYSLOG
+  pattern: '^logging host '
+  description: Remote syslog configured
+- id: SSH-V2
+  pattern: ^ip ssh version 2
+  description: SSH version 2 only
+forbidden:
+- id: TELNET
+  pattern: transport input .*telnet
+  description: Telnet allowed on VTY
+- id: SNMP-PUBLIC
+  pattern: ^snmp-server community (public|private)\b
+  description: Default SNMP community
+- id: ENABLE-PLAIN
+  pattern: '^enable password '
+  description: Plain-text enable password

@@ -1,0 +1,10 @@
+[
+  {
+    "mw_id": "MW-2026-311",
+    "ci_id": "esx-dc1-02",
+    "start": "2026-11-20T02:00:00.000Z",
+    "end": "2026-11-20T04:30:00.000Z",
+    "change_id": "CHG-2026-1302",
+    "description": "ESXi patching esx-dc1-02"
+  }
+]

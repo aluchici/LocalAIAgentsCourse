@@ -1,0 +1,280 @@
+{
+  "users": {
+    "g.petrescu": {
+      "domains": [
+        "chat.deepseek.com",
+        "perplexity.ai"
+      ],
+      "uploads_files": true
+    },
+    "a.dobre3": {
+      "domains": [
+        "gemini.google.com"
+      ],
+      "uploads_files": false
+    },
+    "l.lazar2": {
+      "domains": [
+        "claude.ai",
+        "gemini.google.com"
+      ],
+      "uploads_files": false
+    },
+    "v.sandu": {
+      "domains": [
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "l.fischer": {
+      "domains": [
+        "poe.com",
+        "chat.deepseek.com"
+      ],
+      "uploads_files": false
+    },
+    "e.neagu2": {
+      "domains": [
+        "chatgpt.com"
+      ],
+      "uploads_files": false
+    },
+    "m.cristea3": {
+      "domains": [
+        "chat.deepseek.com",
+        "translate-ai-free.com"
+      ],
+      "uploads_files": false
+    },
+    "a.popa": {
+      "domains": [
+        "claude.ai"
+      ],
+      "uploads_files": false
+    },
+    "a.stoica": {
+      "domains": [
+        "gemini.google.com",
+        "pdf-ai-convert.io"
+      ],
+      "uploads_files": false
+    },
+    "r.ene2": {
+      "domains": [
+        "gemini.google.com",
+        "chatgpt.com"
+      ],
+      "uploads_files": true
+    },
+    "d.horvath": {
+      "domains": [
+        "gemini.google.com"
+      ],
+      "uploads_files": true
+    },
+    "e.rossi2": {
+      "domains": [
+        "pdf-ai-convert.io",
+        "gemini.google.com"
+      ],
+      "uploads_files": false
+    },
+    "r.silva": {
+      "domains": [
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "j.toma": {
+      "domains": [
+        "gemini.google.com"
+      ],
+      "uploads_files": false
+    },
+    "n.gheorghe": {
+      "domains": [
+        "chatgpt.com",
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "s.kovacs": {
+      "domains": [
+        "claude.ai"
+      ],
+      "uploads_files": false
+    },
+    "s.weber": {
+      "domains": [
+        "claude.ai",
+        "pdf-ai-convert.io"
+      ],
+      "uploads_files": false
+    },
+    "e.larsen": {
+      "domains": [
+        "translate-ai-free.com"
+      ],
+      "uploads_files": true
+    },
+    "l.nistor": {
+      "domains": [
+        "chat.deepseek.com",
+        "gemini.google.com"
+      ],
+      "uploads_files": false
+    },
+    "a.rusu": {
+      "domains": [
+        "translate-ai-free.com",
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "c.ionescu": {
+      "domains": [
+        "gemini.google.com",
+        "claude.ai"
+      ],
+      "uploads_files": false
+    },
+    "r.stoica": {
+      "domains": [
+        "pdf-ai-convert.io"
+      ],
+      "uploads_files": false
+    },
+    "m.larsen2": {
+      "domains": [
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "s.pavel": {
+      "domains": [
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "l.barbu2": {
+      "domains": [
+        "chat.deepseek.com"
+      ],
+      "uploads_files": true
+    },
+    "r.dobre": {
+      "domains": [
+        "translate-ai-free.com",
+        "claude.ai"
+      ],
+      "uploads_files": true
+    },
+    "c.petrescu": {
+      "domains": [
+        "chat.deepseek.com",
+        "claude.ai"
+      ],
+      "uploads_files": false
+    },
+    "m.haddad": {
+      "domains": [
+        "perplexity.ai"
+      ],
+      "uploads_files": false
+    },
+    "p.nistor": {
+      "domains": [
+        "chatgpt.com",
+        "pdf-ai-convert.io"
+      ],
+      "uploads_files": false
+    },
+    "p.kovacs": {
+      "domains": [
+        "chat.deepseek.com"
+      ],
+      "uploads_files": false
+    },
+    "d.matei": {
+      "domains": [
+        "poe.com",
+        "claude.ai"
+      ],
+      "uploads_files": false
+    },
+    "m.larsen": {
+      "domains": [
+        "poe.com"
+      ],
+      "uploads_files": true
+    },
+    "i.ene": {
+      "domains": [
+        "perplexity.ai"
+      ],
+      "uploads_files": true
+    },
+    "m.fischer": {
+      "domains": [
+        "poe.com",
+        "claude.ai"
+      ],
+      "uploads_files": false
+    },
+    "r.lazar": {
+      "domains": [
+        "chatgpt.com"
+      ],
+      "uploads_files": false
+    },
+    "m.nistor2": {
+      "domains": [
+        "chatgpt.com",
+        "pdf-ai-convert.io"
+      ],
+      "uploads_files": false
+    },
+    "s.rossi2": {
+      "domains": [
+        "poe.com"
+      ],
+      "uploads_files": false
+    },
+    "i.popa": {
+      "domains": [
+        "chat.deepseek.com"
+      ],
+      "uploads_files": true
+    }
+  },
+  "extension_users": [
+    "o.moldovan",
+    "i.cristea3",
+    "e.novak",
+    "b.kovacs",
+    "s.petrescu",
+    "s.munteanu",
+    "c.rusu",
+    "t.barbu",
+    "c.silva",
+    "s.matei",
+    "a.florea3",
+    "i.kovacs2",
+    "e.ionescu",
+    "d.nistor"
+  ],
+  "server_integrations": [
+    {
+      "host": "SRV-DC1-APP01",
+      "account": "svc_reporting",
+      "domain": "api.openai.com"
+    }
+  ],
+  "runaway_agent": {
+    "app": "soc-reviewer-dev",
+    "user": "s.stan",
+    "date": "2026-11-12",
+    "start": "14:02Z",
+    "end": "16:35Z"
+  }
+}

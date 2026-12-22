@@ -1,0 +1,22 @@
+{
+  "name": "From Python to AI Agents (CPU)",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "..",
+    "args": {
+      "PIP_INDEX_URL": "https://pypi.org/simple",
+      "TORCH_INDEX_URL": "https://download.pytorch.org/whl/cpu"
+    }
+  },
+  "forwardPorts": [8000, 8443, 8888],
+  "postStartCommand": "nohup python scripts/start_services.py > /tmp/lab-services.log 2>&1 &",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  },
+  "remoteEnv": {
+    "LLM_PROVIDER": "ollama",
+    "OLLAMA_BASE_URL": "http://host.docker.internal:11434"
+  }
+}

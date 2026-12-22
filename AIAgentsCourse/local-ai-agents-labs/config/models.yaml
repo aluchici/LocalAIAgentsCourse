@@ -1,0 +1,57 @@
+# Which model each lab "role" uses.  Pick a profile with the environment variable
+#   LAB_PROFILE=gpu12 | gpu8 | cpu
+# or leave it unset: labkit picks gpu12 for >= 11 GB VRAM, gpu8 for >= 7 GB, cpu otherwise.
+#
+# Sizes are Ollama Q4_K_M downloads (approx). VRAM in use = weights + KV cache (grows with num_ctx).
+# To use an internal mirror, see scripts/download_models.py --help (OLLAMA_URL / HF_ENDPOINT).
+
+defaults:
+  num_ctx: 8192          # context window we ask Ollama for. Same value everywhere = no model reloads.
+  temperature: 0.2
+  keep_alive: "30m"      # how long Ollama keeps a model in VRAM after the last call
+  think: false           # reasoning mode off by default (faster); labs switch it on explicitly
+
+profiles:
+  gpu12:                 # 12 GB cards (RTX 3060 12GB, 4070, A2000 12GB, ...)
+    main: qwen3:8b       # agents, tool calling            ~5.2 GB
+    small: qwen3:1.7b    # fast classifier / sub-agents    ~1.4 GB
+    judge: qwen3:8b      # LLM-as-judge
+    teacher: qwen3:8b    # distillation teacher (2.1)
+    embed: nomic-embed-text        # 768-d embeddings     ~0.3 GB
+    guard: llama-guard3:1b         # safety classifier    ~1.6 GB
+    moe: granite3.1-moe:3b         # small mixture-of-experts for the dense-vs-MoE comparison
+    compare: [qwen3:8b, qwen3:4b, qwen3:1.7b, llama3.2:3b, gemma3:4b, granite3.1-moe:3b]
+  gpu8:                  # 8 GB cards (RTX 3070/4060, T4 16GB also fine here)
+    main: qwen3:4b       #                                  ~2.6 GB
+    small: qwen3:1.7b
+    judge: qwen3:4b
+    teacher: qwen3:8b    # used only in batch distillation (slower but fits alone)
+    embed: nomic-embed-text
+    guard: llama-guard3:1b
+    moe: granite3.1-moe:3b
+    compare: [qwen3:4b, qwen3:1.7b, llama3.2:3b, gemma3:4b, granite3.1-moe:3b]
+  cpu:                   # trainer laptop / dry runs without a GPU (slow but works)
+    main: qwen3:1.7b
+    small: qwen3:0.6b
+    judge: qwen3:1.7b
+    teacher: qwen3:1.7b
+    embed: nomic-embed-text
+    guard: llama-guard3:1b
+    moe: granite3.1-moe:1b
+    compare: [qwen3:1.7b, qwen3:0.6b, llama3.2:1b]
+
+# Hugging Face models (downloaded once into ./models/hf/)
+hf_models:
+  probe_llm: Qwen/Qwen2.5-0.5B-Instruct            # 1.1: look inside a model (logits, attention, KV cache)  ~1 GB
+  reranker: BAAI/bge-reranker-base                  # 1.4: cross-encoder reranking                           ~1.1 GB
+  finetune_base: unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit   # 2.2: QLoRA base (pre-quantised 4-bit)          ~1.2 GB
+
+# Licences, for the model-selection discussion in 1.2 (check the model card before production use!)
+licenses:
+  qwen3: Apache-2.0
+  llama3.2: Llama 3.2 Community License (acceptable-use policy, attribution)
+  gemma3: Gemma Terms of Use
+  granite3.1-moe: Apache-2.0
+  nomic-embed-text: Apache-2.0
+  llama-guard3: Llama 3.1/3.2 Community License
+  Qwen2.5: Apache-2.0 (except 3B and 72B variants)

@@ -1,0 +1,69 @@
+{
+  "analyst1": {
+    "api_key": "lab-analyst1-key",
+    "groups": [
+      "all",
+      "soc"
+    ],
+    "description": "SOC analyst L1"
+  },
+  "lead1": {
+    "api_key": "lab-lead1-key",
+    "groups": [
+      "all",
+      "soc",
+      "soc-leads"
+    ],
+    "description": "SOC lead"
+  },
+  "noc1": {
+    "api_key": "lab-noc1-key",
+    "groups": [
+      "all",
+      "noc",
+      "it"
+    ],
+    "description": "NOC engineer"
+  },
+  "hr1": {
+    "api_key": "lab-hr1-key",
+    "groups": [
+      "all",
+      "hr"
+    ],
+    "description": "HR partner"
+  },
+  "aigov1": {
+    "api_key": "lab-aigov1-key",
+    "groups": [
+      "all",
+      "ai-governance",
+      "risk"
+    ],
+    "description": "AI governance officer"
+  },
+  "employee1": {
+    "api_key": "lab-employee1-key",
+    "groups": [
+      "all"
+    ],
+    "description": "Any employee"
+  },
+  "agent-soc-reviewer": {
+    "api_key": "lab-agent-soc-key",
+    "groups": [
+      "all",
+      "soc"
+    ],
+    "description": "Read-only key for the SOC agent"
+  },
+  "agent-noc-triage": {
+    "api_key": "lab-agent-noc-key",
+    "groups": [
+      "all",
+      "noc",
+      "it"
+    ],
+    "description": "Read-only key for the NOC agent"
+  }
+}

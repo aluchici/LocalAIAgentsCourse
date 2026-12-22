@@ -1,0 +1,160 @@
+{
+  "storage_latency": {
+    "san-dc1-01": {
+      "read_latency_ms": 48,
+      "write_latency_ms": 61,
+      "controllers": {
+        "A": "ok",
+        "B": "degraded"
+      },
+      "cache": "write-through (battery fault on B)",
+      "iops": 18200
+    }
+  },
+  "db_health": {
+    "core-db-01": {
+      "status": "up",
+      "role": "primary",
+      "io_wait_pct": 38,
+      "active_sessions": 412,
+      "blocked_sessions": 57,
+      "top_wait_event": "db file sequential read",
+      "replication_to_standby": "ok, lag 4 s"
+    },
+    "pay-db-01": {
+      "status": "up",
+      "role": "primary",
+      "io_wait_pct": 22,
+      "active_sessions": 96,
+      "blocked_sessions": 6,
+      "top_wait_event": "log file sync"
+    },
+    "core-db-02": {
+      "status": "up",
+      "role": "standby",
+      "io_wait_pct": 9,
+      "apply_lag_s": 4
+    }
+  },
+  "queue_depth": {
+    "mq-01": {
+      "queues": {
+        "CARD.AUTH.REQ": {
+          "depth": 48213,
+          "enqueue_rate_per_s": 850,
+          "dequeue_rate_per_s": 0,
+          "open_input_count": 0
+        },
+        "CARD.AUTH.RSP": {
+          "depth": 3,
+          "open_input_count": 2
+        },
+        "PAY.OUT": {
+          "depth": 41,
+          "open_input_count": 2
+        }
+      }
+    }
+  },
+  "service_status": {
+    "card-auth-01": {
+      "card-auth-consumer": {
+        "state": "hung",
+        "since": "2026-11-20T16:47:50Z",
+        "threads_blocked": 64,
+        "last_message": "2026-11-20T16:47:49Z"
+      },
+      "card-auth-api": {
+        "state": "running"
+      }
+    },
+    "card-auth-02": {
+      "card-auth-consumer": {
+        "state": "hung",
+        "since": "2026-11-20T16:48:02Z",
+        "threads_blocked": 64
+      },
+      "card-auth-api": {
+        "state": "running"
+      }
+    },
+    "log-srv-01": {
+      "rsyslog": {
+        "state": "running",
+        "note": "output queue suspended - no space left on device"
+      }
+    }
+  },
+  "switch_port": {
+    "sw-dc1-tor-03": {
+      "Eth1/12": {
+        "status": "up",
+        "flaps_last_hour": 37,
+        "crc_errors": 15890,
+        "crc_trend": "rising",
+        "optic_rx_power_dbm": -14.2,
+        "optic_rx_threshold_dbm": -11.0,
+        "connected_to": "esx-dc1-05 vmnic2"
+      }
+    }
+  },
+  "ping": {
+    "esx-dc1-05": {
+      "packet_loss_pct": 30,
+      "rtt_ms_avg": 4.8
+    },
+    "mb-api-02": {
+      "packet_loss_pct": 28,
+      "rtt_ms_avg": 5.1
+    },
+    "teller-app-01": {
+      "packet_loss_pct": 31,
+      "rtt_ms_avg": 5.0
+    },
+    "ib-web-03": {
+      "packet_loss_pct": 29,
+      "rtt_ms_avg": 4.9
+    }
+  },
+  "disk_usage": {
+    "log-srv-01": {
+      "/": {
+        "used_pct": 41
+      },
+      "/var": {
+        "used_pct": 95,
+        "largest": "/var/spool/rsyslog (212 GB)"
+      }
+    }
+  },
+  "cert_check": {
+    "lb-ext-01": {
+      "mb.danubia-bank.ro": {
+        "not_after": "2026-11-25T23:59:59Z",
+        "days_left": 5,
+        "issuer": "Public CA G2"
+      },
+      "ib.danubia-bank.ro": {
+        "not_after": "2027-06-30T23:59:59Z",
+        "days_left": 222
+      }
+    }
+  },
+  "tail_logs": {
+    "core-app-01": [
+      "ERROR TxnTimeoutException: call to core-db-01 exceeded 5000 ms",
+      "WARN pool 'coredb' exhausted (200/200)"
+    ],
+    "card-auth-01": [
+      "WARN consumer thread pool saturated",
+      "ERROR MQRC 2009 connection broken - reconnect loop",
+      "WARN no messages consumed for 30 s"
+    ],
+    "log-srv-01": [
+      "rsyslogd: action 'fwd' suspended (no space left on device)"
+    ],
+    "ib-api-01": [
+      "ERROR upstream core-app timeout after 5000 ms"
+    ]
+  }
+}

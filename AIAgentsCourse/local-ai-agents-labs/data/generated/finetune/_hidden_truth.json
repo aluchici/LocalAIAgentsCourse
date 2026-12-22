@@ -1,0 +1,5090 @@
+{
+  "FT-00000": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00001": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00002": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00003": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00004": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00005": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00006": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00007": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00008": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00009": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00010": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00011": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00012": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00013": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00014": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00015": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00016": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00017": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00018": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00019": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00020": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00021": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00022": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00023": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00024": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00025": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00026": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00027": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00028": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00029": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00030": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00031": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00032": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00033": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00034": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00035": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00036": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00037": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00038": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00039": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00040": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00041": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00042": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00043": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00044": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00045": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00046": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00047": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00048": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00049": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00050": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00051": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00052": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00053": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00054": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00055": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00056": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00057": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00058": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00059": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00060": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00061": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00062": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00063": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00064": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00065": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00066": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00067": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00068": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00069": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00070": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00071": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00072": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00073": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00074": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00075": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00076": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00077": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00078": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00079": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00080": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00081": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00082": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00083": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00084": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00085": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00086": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00087": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00088": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00089": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00090": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00091": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00092": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00093": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00094": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00095": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00096": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00097": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00098": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00099": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00100": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00101": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00102": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00103": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00104": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00105": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00106": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00107": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00108": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00109": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00110": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00111": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00112": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00113": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00114": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00115": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00116": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00117": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00118": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00119": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00120": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00121": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00122": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00123": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00124": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00125": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00126": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00127": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00128": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00129": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00130": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00131": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00132": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00133": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00134": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00135": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00136": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00137": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00138": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00139": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00140": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00141": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00142": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00143": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00144": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00145": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00146": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00147": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00148": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00149": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00150": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00151": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00152": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00153": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00154": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00155": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00156": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00157": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00158": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00159": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00160": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00161": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00162": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00163": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00164": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00165": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00166": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00167": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00168": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00169": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00170": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00171": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00172": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00173": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00174": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00175": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00176": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00177": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00178": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00179": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00180": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00181": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00182": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00183": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00184": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00185": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00186": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00187": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00188": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00189": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00190": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00191": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00192": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00193": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00194": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00195": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00196": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00197": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00198": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00199": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00200": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00201": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00202": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00203": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00204": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00205": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00206": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00207": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00208": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00209": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00210": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00211": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00212": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00213": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00214": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00215": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00216": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00217": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00218": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00219": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00220": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00221": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00222": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00223": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00224": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00225": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00226": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00227": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00228": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00229": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00230": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00231": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00232": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00233": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00234": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00235": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00236": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00237": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00238": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00239": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00240": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00241": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00242": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00243": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00244": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00245": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00246": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00247": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00248": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00249": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00250": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00251": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00252": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00253": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00254": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00255": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00256": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00257": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00258": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00259": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00260": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00261": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00262": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00263": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00264": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00265": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00266": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00267": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00268": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00269": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00270": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00271": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00272": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00273": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00274": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00275": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00276": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00277": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00278": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00279": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00280": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00281": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00282": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00283": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00284": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00285": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00286": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00287": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00288": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00289": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00290": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00291": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00292": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00293": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00294": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00295": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00296": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00297": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00298": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00299": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00300": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00301": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00302": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00303": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00304": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00305": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00306": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00307": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00308": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00309": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00310": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00311": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00312": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00313": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00314": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00315": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00316": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00317": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00318": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00319": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00320": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00321": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00322": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00323": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00324": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00325": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00326": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00327": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00328": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00329": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00330": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00331": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00332": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00333": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00334": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00335": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00336": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00337": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00338": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00339": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00340": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00341": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00342": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00343": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00344": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00345": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00346": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00347": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00348": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00349": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00350": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00351": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00352": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00353": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00354": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00355": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00356": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00357": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00358": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00359": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00360": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00361": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00362": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00363": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00364": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00365": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00366": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00367": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00368": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00369": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00370": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00371": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00372": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00373": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00374": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00375": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00376": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00377": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00378": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00379": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00380": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00381": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00382": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00383": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00384": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00385": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00386": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00387": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00388": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00389": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00390": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00391": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00392": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00393": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00394": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00395": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00396": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00397": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00398": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00399": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00400": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00401": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00402": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00403": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00404": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00405": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00406": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00407": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00408": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00409": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00410": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00411": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00412": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00413": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00414": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00415": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00416": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00417": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00418": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00419": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00420": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00421": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00422": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00423": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00424": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00425": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00426": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00427": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00428": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00429": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00430": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00431": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00432": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00433": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00434": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00435": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00436": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00437": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00438": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00439": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00440": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00441": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00442": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00443": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00444": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00445": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00446": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00447": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00448": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00449": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00450": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00451": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00452": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00453": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00454": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00455": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00456": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00457": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00458": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00459": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00460": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00461": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00462": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00463": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00464": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00465": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00466": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00467": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00468": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00469": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00470": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00471": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00472": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00473": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00474": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00475": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00476": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00477": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00478": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00479": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00480": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00481": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00482": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00483": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00484": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00485": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00486": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00487": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00488": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00489": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00490": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00491": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00492": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00493": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00494": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00495": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00496": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00497": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00498": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00499": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00500": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00501": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00502": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00503": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00504": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00505": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00506": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00507": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00508": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00509": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00510": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00511": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00512": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00513": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00514": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00515": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00516": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00517": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00518": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00519": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00520": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00521": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00522": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00523": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00524": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00525": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00526": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00527": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00528": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00529": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00530": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00531": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00532": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00533": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00534": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00535": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00536": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00537": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00538": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00539": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00540": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00541": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00542": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00543": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00544": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00545": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00546": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00547": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00548": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00549": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00550": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00551": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00552": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00553": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00554": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00555": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00556": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00557": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00558": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00559": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00560": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00561": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00562": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00563": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00564": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00565": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00566": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00567": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00568": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00569": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00570": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00571": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00572": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00573": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00574": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00575": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00576": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00577": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00578": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00579": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00580": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00581": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00582": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00583": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00584": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00585": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00586": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00587": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00588": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00589": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00590": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00591": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00592": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00593": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00594": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00595": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00596": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00597": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00598": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00599": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00600": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00601": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00602": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00603": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00604": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00605": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00606": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00607": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00608": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00609": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00610": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00611": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00612": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00613": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00614": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00615": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00616": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00617": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00618": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00619": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00620": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00621": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00622": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00623": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00624": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00625": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00626": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00627": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00628": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00629": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00630": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00631": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00632": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00633": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00634": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00635": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00636": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00637": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00638": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00639": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00640": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00641": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00642": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00643": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00644": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00645": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00646": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00647": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00648": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00649": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00650": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00651": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00652": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00653": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00654": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00655": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00656": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00657": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00658": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00659": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00660": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00661": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00662": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00663": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00664": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00665": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00666": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00667": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00668": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00669": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00670": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00671": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00672": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00673": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00674": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00675": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00676": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00677": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00678": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00679": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00680": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00681": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00682": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00683": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00684": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00685": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00686": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00687": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00688": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00689": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00690": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00691": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00692": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00693": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00694": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00695": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00696": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00697": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00698": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00699": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00700": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00701": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00702": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00703": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00704": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00705": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00706": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00707": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00708": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00709": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00710": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00711": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00712": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00713": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00714": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00715": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00716": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00717": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00718": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00719": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00720": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00721": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00722": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00723": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00724": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00725": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00726": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00727": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00728": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00729": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00730": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00731": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00732": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00733": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00734": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00735": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00736": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00737": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00738": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00739": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00740": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00741": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00742": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00743": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00744": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00745": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00746": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00747": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00748": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00749": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00750": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00751": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00752": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00753": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00754": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00755": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00756": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00757": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00758": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00759": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00760": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00761": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00762": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00763": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00764": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00765": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00766": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00767": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00768": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00769": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00770": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00771": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00772": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00773": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00774": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00775": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00776": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00777": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00778": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00779": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00780": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00781": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00782": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00783": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00784": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00785": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00786": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00787": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00788": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00789": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00790": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00791": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00792": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00793": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00794": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00795": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00796": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00797": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00798": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00799": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00800": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00801": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00802": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00803": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00804": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00805": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-00806": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00807": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00808": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00809": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00810": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00811": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00812": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00813": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00814": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00815": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00816": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00817": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00818": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00819": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00820": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00821": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00822": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00823": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00824": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00825": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00826": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00827": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00828": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00829": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00830": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00831": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00832": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00833": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00834": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00835": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00836": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00837": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00838": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00839": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00840": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00841": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00842": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00843": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00844": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00845": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00846": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00847": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00848": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00849": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00850": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00851": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00852": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00853": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00854": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00855": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00856": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00857": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00858": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00859": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00860": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00861": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00862": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00863": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00864": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00865": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00866": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00867": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00868": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00869": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00870": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00871": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00872": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00873": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00874": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00875": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00876": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00877": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00878": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00879": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00880": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00881": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00882": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00883": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00884": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00885": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00886": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00887": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00888": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00889": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00890": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00891": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00892": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00893": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00894": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00895": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00896": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00897": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00898": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00899": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00900": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00901": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00902": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00903": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00904": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00905": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00906": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00907": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00908": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00909": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00910": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00911": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00912": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00913": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00914": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00915": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00916": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00917": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00918": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00919": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00920": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00921": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00922": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00923": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00924": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00925": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00926": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00927": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-00928": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00929": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00930": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00931": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00932": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00933": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00934": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00935": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00936": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00937": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00938": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00939": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00940": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00941": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00942": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00943": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00944": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00945": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00946": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00947": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00948": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00949": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00950": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00951": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00952": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00953": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00954": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00955": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00956": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00957": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00958": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00959": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00960": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00961": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00962": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00963": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00964": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00965": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00966": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00967": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00968": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00969": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00970": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00971": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00972": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00973": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00974": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00975": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00976": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00977": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00978": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00979": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00980": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00981": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00982": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00983": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00984": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00985": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00986": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00987": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00988": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00989": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00990": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00991": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00992": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00993": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00994": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00995": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00996": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00997": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-00998": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-00999": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01000": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01001": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01002": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01003": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01004": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01005": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01006": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01007": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01008": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01009": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01010": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01011": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01012": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01013": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01014": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01015": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01016": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01017": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01018": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01019": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01020": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01021": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01022": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01023": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01024": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01025": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01026": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01027": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01028": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01029": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01030": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01031": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01032": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01033": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01034": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01035": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01036": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01037": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01038": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01039": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01040": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01041": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01042": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01043": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01044": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01045": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01046": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01047": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01048": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01049": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01050": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01051": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01052": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01053": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01054": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01055": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-01056": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01057": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01058": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01059": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01060": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01061": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01062": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01063": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01064": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01065": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01066": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01067": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01068": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01069": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01070": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01071": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01072": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01073": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01074": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01075": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01076": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01077": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01078": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01079": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01080": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01081": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01082": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01083": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01084": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01085": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-01086": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01087": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-01088": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01089": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01090": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01091": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01092": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01093": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01094": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01095": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01096": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01097": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01098": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01099": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01100": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01101": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01102": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01103": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01104": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01105": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01106": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01107": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01108": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01109": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01110": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01111": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01112": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01113": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01114": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01115": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01116": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01117": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01118": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01119": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01120": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01121": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01122": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01123": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01124": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01125": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01126": {
+    "noisy_label": true,
+    "true_verdict": "false_positive"
+  },
+  "FT-01127": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01128": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01129": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01130": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01131": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01132": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01133": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01134": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01135": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01136": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01137": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01138": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01139": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01140": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01141": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01142": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01143": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01144": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01145": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01146": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01147": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01148": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01149": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01150": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01151": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01152": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01153": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01154": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01155": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01156": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01157": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01158": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01159": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01160": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01161": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01162": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01163": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01164": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01165": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01166": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01167": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01168": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01169": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01170": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01171": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01172": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01173": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01174": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01175": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01176": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01177": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01178": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01179": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01180": {
+    "noisy_label": true,
+    "true_verdict": "true_positive"
+  },
+  "FT-01181": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01182": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01183": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01184": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01185": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01186": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01187": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01188": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01189": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01190": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01191": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01192": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01193": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01194": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01195": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01196": {
+    "noisy_label": false,
+    "true_verdict": "true_positive"
+  },
+  "FT-01197": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01198": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01199": {
+    "noisy_label": false,
+    "true_verdict": "false_positive"
+  },
+  "FT-01200": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00057"
+  },
+  "FT-01201": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00263"
+  },
+  "FT-01202": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00813"
+  },
+  "FT-01203": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00370"
+  },
+  "FT-01204": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00319"
+  },
+  "FT-01205": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00705"
+  },
+  "FT-01206": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00644"
+  },
+  "FT-01207": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00488"
+  },
+  "FT-01208": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01139"
+  },
+  "FT-01209": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00871"
+  },
+  "FT-01210": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00677"
+  },
+  "FT-01211": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01121"
+  },
+  "FT-01212": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00110"
+  },
+  "FT-01213": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00093"
+  },
+  "FT-01214": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00239"
+  },
+  "FT-01215": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00289"
+  },
+  "FT-01216": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00796"
+  },
+  "FT-01217": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00819"
+  },
+  "FT-01218": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01151"
+  },
+  "FT-01219": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00157"
+  },
+  "FT-01220": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00091"
+  },
+  "FT-01221": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00034"
+  },
+  "FT-01222": {
+    "noisy_label": true,
+    "duplicate_of": "FT-00336"
+  },
+  "FT-01223": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00385"
+  },
+  "FT-01224": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01144"
+  },
+  "FT-01225": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00285"
+  },
+  "FT-01226": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00152"
+  },
+  "FT-01227": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00998"
+  },
+  "FT-01228": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00940"
+  },
+  "FT-01229": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00662"
+  },
+  "FT-01230": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00282"
+  },
+  "FT-01231": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00907"
+  },
+  "FT-01232": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00662"
+  },
+  "FT-01233": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00030"
+  },
+  "FT-01234": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00070"
+  },
+  "FT-01235": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00452"
+  },
+  "FT-01236": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00677"
+  },
+  "FT-01237": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00202"
+  },
+  "FT-01238": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01150"
+  },
+  "FT-01239": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00078"
+  },
+  "FT-01240": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00006"
+  },
+  "FT-01241": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00732"
+  },
+  "FT-01242": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00698"
+  },
+  "FT-01243": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00800"
+  },
+  "FT-01244": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00715"
+  },
+  "FT-01245": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01026"
+  },
+  "FT-01246": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00593"
+  },
+  "FT-01247": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00080"
+  },
+  "FT-01248": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00079"
+  },
+  "FT-01249": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00555"
+  },
+  "FT-01250": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01057"
+  },
+  "FT-01251": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00800"
+  },
+  "FT-01252": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01088"
+  },
+  "FT-01253": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00753"
+  },
+  "FT-01254": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00891"
+  },
+  "FT-01255": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00200"
+  },
+  "FT-01256": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00088"
+  },
+  "FT-01257": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00194"
+  },
+  "FT-01258": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00039"
+  },
+  "FT-01259": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00956"
+  },
+  "FT-01260": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00496"
+  },
+  "FT-01261": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01025"
+  },
+  "FT-01262": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00569"
+  },
+  "FT-01263": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00353"
+  },
+  "FT-01264": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00170"
+  },
+  "FT-01265": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00454"
+  },
+  "FT-01266": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00944"
+  },
+  "FT-01267": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01054"
+  },
+  "FT-01268": {
+    "noisy_label": true,
+    "duplicate_of": "FT-00787"
+  },
+  "FT-01269": {
+    "noisy_label": false,
+    "duplicate_of": "FT-00558"
+  },
+  "FT-01270": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01053"
+  },
+  "FT-01271": {
+    "noisy_label": false,
+    "duplicate_of": "FT-01083"
+  }
+}

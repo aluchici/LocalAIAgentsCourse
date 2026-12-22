@@ -1,0 +1,412 @@
+[
+  {
+    "ci_id": "svc-ib",
+    "name": "Internet Banking",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": true,
+    "owner_group": "Digital Channels"
+  },
+  {
+    "ci_id": "svc-mb",
+    "name": "Mobile Banking",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": true,
+    "owner_group": "Digital Channels"
+  },
+  {
+    "ci_id": "svc-card",
+    "name": "Card Authorization",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": true,
+    "owner_group": "Cards & Payments"
+  },
+  {
+    "ci_id": "svc-pay",
+    "name": "Payments",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": true,
+    "owner_group": "Operations"
+  },
+  {
+    "ci_id": "svc-core",
+    "name": "Core Banking",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": false,
+    "owner_group": "IT Core Systems"
+  },
+  {
+    "ci_id": "svc-teller",
+    "name": "Branch Teller",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": false,
+    "owner_group": "Retail Operations"
+  },
+  {
+    "ci_id": "svc-mail",
+    "name": "Email",
+    "type": "business_service",
+    "environment": "prod",
+    "location": "DC1",
+    "customer_facing": false,
+    "owner_group": "IT Workplace"
+  },
+  {
+    "ci_id": "ib-web-01",
+    "name": "ib-web-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "ib-web-02",
+    "name": "ib-web-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "ib-web-03",
+    "name": "ib-web-03",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "ib-api-01",
+    "name": "ib-api-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "ib-api-02",
+    "name": "ib-api-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "ib-api-03",
+    "name": "ib-api-03",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "mb-api-01",
+    "name": "mb-api-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "mb-api-02",
+    "name": "mb-api-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "mb-api-03",
+    "name": "mb-api-03",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "card-auth-01",
+    "name": "card-auth-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "card-auth-02",
+    "name": "card-auth-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "core-app-01",
+    "name": "core-app-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "core-app-02",
+    "name": "core-app-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "pay-gw-01",
+    "name": "pay-gw-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "pay-gw-02",
+    "name": "pay-gw-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "teller-app-01",
+    "name": "teller-app-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "teller-app-02",
+    "name": "teller-app-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "exch-01",
+    "name": "exch-01",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "exch-02",
+    "name": "exch-02",
+    "type": "application_server",
+    "environment": "prod",
+    "location": "DC1",
+    "owner_group": "App Support"
+  },
+  {
+    "ci_id": "core-db-01",
+    "name": "core-db-01",
+    "type": "database",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "primary",
+    "engine": "Oracle 19c"
+  },
+  {
+    "ci_id": "core-db-02",
+    "name": "core-db-02",
+    "type": "database",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "standby",
+    "engine": "Oracle 19c"
+  },
+  {
+    "ci_id": "pay-db-01",
+    "name": "pay-db-01",
+    "type": "database",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "primary",
+    "engine": "Oracle 19c"
+  },
+  {
+    "ci_id": "mq-01",
+    "name": "mq-01",
+    "type": "message_queue",
+    "environment": "prod",
+    "location": "DC1",
+    "engine": "IBM MQ 9.3",
+    "queues": [
+      "CARD.AUTH.REQ",
+      "CARD.AUTH.RSP",
+      "PAY.OUT"
+    ]
+  },
+  {
+    "ci_id": "san-dc1-01",
+    "name": "san-dc1-01",
+    "type": "storage_array",
+    "environment": "prod",
+    "location": "DC1",
+    "vendor": "StorCo X9",
+    "controllers": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "ci_id": "esx-dc1-01",
+    "name": "esx-dc1-01",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-02",
+    "name": "esx-dc1-02",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-03",
+    "name": "esx-dc1-03",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-04",
+    "name": "esx-dc1-04",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-05",
+    "name": "esx-dc1-05",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-06",
+    "name": "esx-dc1-06",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-07",
+    "name": "esx-dc1-07",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "esx-dc1-08",
+    "name": "esx-dc1-08",
+    "type": "hypervisor_host",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "sw-dc1-tor-01",
+    "name": "sw-dc1-tor-01",
+    "type": "network_switch",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "top-of-rack"
+  },
+  {
+    "ci_id": "sw-dc1-tor-02",
+    "name": "sw-dc1-tor-02",
+    "type": "network_switch",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "top-of-rack"
+  },
+  {
+    "ci_id": "sw-dc1-tor-03",
+    "name": "sw-dc1-tor-03",
+    "type": "network_switch",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "top-of-rack"
+  },
+  {
+    "ci_id": "sw-dc1-tor-04",
+    "name": "sw-dc1-tor-04",
+    "type": "network_switch",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "top-of-rack"
+  },
+  {
+    "ci_id": "sw-core-01",
+    "name": "sw-core-01",
+    "type": "network_switch",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "core"
+  },
+  {
+    "ci_id": "sw-core-02",
+    "name": "sw-core-02",
+    "type": "network_switch",
+    "environment": "prod",
+    "location": "DC1",
+    "role": "core"
+  },
+  {
+    "ci_id": "lb-ext-01",
+    "name": "lb-ext-01",
+    "type": "load_balancer",
+    "environment": "prod",
+    "location": "DC1",
+    "vips": [
+      "ib.danubia-bank.ro",
+      "mb.danubia-bank.ro"
+    ]
+  },
+  {
+    "ci_id": "fw-dmz-01",
+    "name": "fw-dmz-01",
+    "type": "firewall",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "log-srv-01",
+    "name": "log-srv-01",
+    "type": "log_server",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "dns-01",
+    "name": "dns-01",
+    "type": "dns_server",
+    "environment": "prod",
+    "location": "DC1"
+  },
+  {
+    "ci_id": "srv-backup-01",
+    "name": "srv-backup-01",
+    "type": "backup_server",
+    "environment": "prod",
+    "location": "DC1"
+  }
+]

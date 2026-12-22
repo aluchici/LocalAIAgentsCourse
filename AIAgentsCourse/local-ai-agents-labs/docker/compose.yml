@@ -1,0 +1,23 @@
+# Optional containerised stack:  docker compose -f docker/compose.yml up -d
+# Then run notebooks on the host as usual (URLs are the same: localhost:4000 / 9200 / 8100).
+# GPU access for Ollama needs the NVIDIA Container Toolkit.
+services:
+  ollama:
+    image: ollama/ollama:latest          # pin a version / internal mirror in a bank
+    ports: ["11434:11434"]
+    volumes: ["ollama-models:/root/.ollama"]
+    environment:
+      - OLLAMA_CONTEXT_LENGTH=8192
+      - OLLAMA_NUM_PARALLEL=2
+      - OLLAMA_KEEP_ALIVE=30m
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: all, capabilities: [gpu]}]
+  lab-services:
+    build: {context: .., dockerfile: docker/Dockerfile}
+    ports: ["9200:9200", "8100:8100", "4000:4000"]
+    depends_on: [ollama]
+    volumes: ["../data/runtime:/labs/data/runtime"]
+volumes:
+  ollama-models: {}

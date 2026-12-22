@@ -1,0 +1,535 @@
+[
+  {
+    "source": "svc-ib",
+    "target": "ib-web-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "ib-web-01",
+    "target": "ib-api-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "ib-api-01",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-mb",
+    "target": "mb-api-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "mb-api-01",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-ib",
+    "target": "ib-web-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "ib-web-02",
+    "target": "ib-api-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "ib-api-02",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-mb",
+    "target": "mb-api-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "mb-api-02",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-ib",
+    "target": "ib-web-03",
+    "type": "depends_on"
+  },
+  {
+    "source": "ib-web-03",
+    "target": "ib-api-03",
+    "type": "depends_on"
+  },
+  {
+    "source": "ib-api-03",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-mb",
+    "target": "mb-api-03",
+    "type": "depends_on"
+  },
+  {
+    "source": "mb-api-03",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-ib",
+    "target": "lb-ext-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-mb",
+    "target": "lb-ext-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "lb-ext-01",
+    "target": "fw-dmz-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-card",
+    "target": "card-auth-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "card-auth-01",
+    "target": "mq-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "card-auth-01",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-pay",
+    "target": "pay-gw-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "pay-gw-01",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "pay-gw-01",
+    "target": "pay-db-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-teller",
+    "target": "teller-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "teller-app-01",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-core",
+    "target": "core-app-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "core-app-01",
+    "target": "core-db-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-mail",
+    "target": "exch-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-card",
+    "target": "card-auth-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "card-auth-02",
+    "target": "mq-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "card-auth-02",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-pay",
+    "target": "pay-gw-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "pay-gw-02",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "pay-gw-02",
+    "target": "pay-db-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-teller",
+    "target": "teller-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "teller-app-02",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-core",
+    "target": "core-app-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "core-app-02",
+    "target": "core-db-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "svc-mail",
+    "target": "exch-02",
+    "type": "depends_on"
+  },
+  {
+    "source": "core-db-01",
+    "target": "san-dc1-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "core-db-02",
+    "target": "san-dc1-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "pay-db-01",
+    "target": "san-dc1-01",
+    "type": "depends_on"
+  },
+  {
+    "source": "core-db-01",
+    "target": "core-db-02",
+    "type": "replicates_to"
+  },
+  {
+    "source": "ib-web-01",
+    "target": "esx-dc1-01",
+    "type": "runs_on"
+  },
+  {
+    "source": "ib-api-01",
+    "target": "esx-dc1-01",
+    "type": "runs_on"
+  },
+  {
+    "source": "exch-01",
+    "target": "esx-dc1-01",
+    "type": "runs_on"
+  },
+  {
+    "source": "ib-web-02",
+    "target": "esx-dc1-02",
+    "type": "runs_on"
+  },
+  {
+    "source": "ib-api-02",
+    "target": "esx-dc1-02",
+    "type": "runs_on"
+  },
+  {
+    "source": "pay-gw-01",
+    "target": "esx-dc1-02",
+    "type": "runs_on"
+  },
+  {
+    "source": "mb-api-01",
+    "target": "esx-dc1-03",
+    "type": "runs_on"
+  },
+  {
+    "source": "card-auth-01",
+    "target": "esx-dc1-03",
+    "type": "runs_on"
+  },
+  {
+    "source": "core-app-01",
+    "target": "esx-dc1-03",
+    "type": "runs_on"
+  },
+  {
+    "source": "core-app-02",
+    "target": "esx-dc1-04",
+    "type": "runs_on"
+  },
+  {
+    "source": "card-auth-02",
+    "target": "esx-dc1-04",
+    "type": "runs_on"
+  },
+  {
+    "source": "pay-gw-02",
+    "target": "esx-dc1-04",
+    "type": "runs_on"
+  },
+  {
+    "source": "mb-api-02",
+    "target": "esx-dc1-05",
+    "type": "runs_on"
+  },
+  {
+    "source": "teller-app-01",
+    "target": "esx-dc1-05",
+    "type": "runs_on"
+  },
+  {
+    "source": "ib-web-03",
+    "target": "esx-dc1-05",
+    "type": "runs_on"
+  },
+  {
+    "source": "mb-api-03",
+    "target": "esx-dc1-06",
+    "type": "runs_on"
+  },
+  {
+    "source": "teller-app-02",
+    "target": "esx-dc1-06",
+    "type": "runs_on"
+  },
+  {
+    "source": "ib-api-03",
+    "target": "esx-dc1-06",
+    "type": "runs_on"
+  },
+  {
+    "source": "mq-01",
+    "target": "esx-dc1-07",
+    "type": "runs_on"
+  },
+  {
+    "source": "exch-02",
+    "target": "esx-dc1-07",
+    "type": "runs_on"
+  },
+  {
+    "source": "dns-01",
+    "target": "esx-dc1-07",
+    "type": "runs_on"
+  },
+  {
+    "source": "log-srv-01",
+    "target": "esx-dc1-08",
+    "type": "runs_on"
+  },
+  {
+    "source": "srv-backup-01",
+    "target": "esx-dc1-08",
+    "type": "runs_on"
+  },
+  {
+    "source": "esx-dc1-01",
+    "target": "sw-dc1-tor-01",
+    "type": "connected_to",
+    "port": "Eth1/5"
+  },
+  {
+    "source": "esx-dc1-02",
+    "target": "sw-dc1-tor-01",
+    "type": "connected_to",
+    "port": "Eth1/6"
+  },
+  {
+    "source": "esx-dc1-03",
+    "target": "sw-dc1-tor-02",
+    "type": "connected_to",
+    "port": "Eth1/7"
+  },
+  {
+    "source": "esx-dc1-04",
+    "target": "sw-dc1-tor-02",
+    "type": "connected_to",
+    "port": "Eth1/8"
+  },
+  {
+    "source": "esx-dc1-05",
+    "target": "sw-dc1-tor-03",
+    "type": "connected_to",
+    "port": "Eth1/12"
+  },
+  {
+    "source": "esx-dc1-06",
+    "target": "sw-dc1-tor-03",
+    "type": "connected_to",
+    "port": "Eth1/10"
+  },
+  {
+    "source": "esx-dc1-07",
+    "target": "sw-dc1-tor-04",
+    "type": "connected_to",
+    "port": "Eth1/11"
+  },
+  {
+    "source": "esx-dc1-08",
+    "target": "sw-dc1-tor-04",
+    "type": "connected_to",
+    "port": "Eth1/12"
+  },
+  {
+    "source": "sw-dc1-tor-01",
+    "target": "sw-core-01",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-01",
+    "target": "sw-core-02",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-02",
+    "target": "sw-core-01",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-02",
+    "target": "sw-core-02",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-03",
+    "target": "sw-core-01",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-03",
+    "target": "sw-core-02",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-04",
+    "target": "sw-core-01",
+    "type": "connected_to"
+  },
+  {
+    "source": "sw-dc1-tor-04",
+    "target": "sw-core-02",
+    "type": "connected_to"
+  },
+  {
+    "source": "ib-web-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "ib-api-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "exch-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "ib-web-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "ib-api-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "pay-gw-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "mb-api-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "card-auth-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "core-app-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "core-app-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "card-auth-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "pay-gw-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "mb-api-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "teller-app-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "ib-web-03",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "mb-api-03",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "teller-app-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "ib-api-03",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "mq-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "exch-02",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "dns-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  },
+  {
+    "source": "srv-backup-01",
+    "target": "log-srv-01",
+    "type": "sends_logs_to"
+  }
+]

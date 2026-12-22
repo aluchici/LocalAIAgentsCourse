@@ -1,0 +1,15 @@
+# GPU extras: lab 1.1 (look inside a model), 1.4 (cross-encoder reranker), 2.2 (QLoRA fine-tuning).
+# Linux or WSL2 with an NVIDIA driver. Install torch for YOUR CUDA version first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# then:
+#   pip install -r requirements-finetune.txt
+# Unsloth pins compatible versions of transformers/trl/peft itself; if pip reports conflicts follow
+# https://docs.unsloth.ai (installation) for your torch/CUDA combination.
+unsloth
+transformers
+trl
+peft
+datasets
+accelerate
+bitsandbytes
+sentencepiece

@@ -1,0 +1,367 @@
+{
+  "198.51.100.11": {
+    "indicator": "198.51.100.11",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "corporate-vpn-egress"
+    ],
+    "note": "Danubia Bank GlobalProtect egress (Frankfurt PoP), range 198.51.100.0/25"
+  },
+  "198.51.100.12": {
+    "indicator": "198.51.100.12",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "corporate-vpn-egress"
+    ],
+    "note": "Danubia Bank GlobalProtect egress (Frankfurt PoP), range 198.51.100.0/25"
+  },
+  "198.51.100.13": {
+    "indicator": "198.51.100.13",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "corporate-vpn-egress"
+    ],
+    "note": "Danubia Bank GlobalProtect egress (Frankfurt PoP), range 198.51.100.0/25"
+  },
+  "198.51.100.14": {
+    "indicator": "198.51.100.14",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "corporate-vpn-egress"
+    ],
+    "note": "Danubia Bank GlobalProtect egress (Frankfurt PoP), range 198.51.100.0/25"
+  },
+  "198.51.100.21": {
+    "indicator": "198.51.100.21",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "corporate-vpn-egress"
+    ],
+    "note": "Danubia Bank GlobalProtect egress (Frankfurt PoP), range 198.51.100.0/25"
+  },
+  "198.51.100.22": {
+    "indicator": "198.51.100.22",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "corporate-vpn-egress"
+    ],
+    "note": "Danubia Bank GlobalProtect egress (Frankfurt PoP), range 198.51.100.0/25"
+  },
+  "asig-partener.ro": {
+    "indicator": "asig-partener.ro",
+    "type": "domain",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "partner",
+      "allowlisted"
+    ]
+  },
+  "leasing-danubia.ro": {
+    "indicator": "leasing-danubia.ro",
+    "type": "domain",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "partner",
+      "allowlisted"
+    ]
+  },
+  "cardproc-services.eu": {
+    "indicator": "cardproc-services.eu",
+    "type": "domain",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "partner",
+      "allowlisted"
+    ]
+  },
+  "audit-firm-ro.ro": {
+    "indicator": "audit-firm-ro.ro",
+    "type": "domain",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "partner",
+      "allowlisted"
+    ]
+  },
+  "danubia-backup-prod.s3.eu-central-1.amazonaws.com": {
+    "indicator": "danubia-backup-prod.s3.eu-central-1.amazonaws.com",
+    "type": "domain",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "sanctioned-backup",
+      "approved-destination"
+    ]
+  },
+  "10.10.5.50": {
+    "indicator": "10.10.5.50",
+    "type": "ip",
+    "verdict": "benign",
+    "score": 0,
+    "tags": [
+      "internal",
+      "vulnerability-scanner"
+    ]
+  },
+  "dhl-delivery-ro.com": {
+    "indicator": "dhl-delivery-ro.com",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 88,
+    "tags": [
+      "phishing",
+      "lookalike"
+    ]
+  },
+  "msoffice-licensing.com": {
+    "indicator": "msoffice-licensing.com",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 95,
+    "tags": [
+      "c2",
+      "loader"
+    ]
+  },
+  "652d76de0d399ae836aaedf8900d1197024ab0c57bcf34905ddecc0bc58d0d75": {
+    "indicator": "652d76de0d399ae836aaedf8900d1197024ab0c57bcf34905ddecc0bc58d0d75",
+    "type": "sha256",
+    "verdict": "malicious",
+    "score": 90,
+    "tags": [
+      "macro-dropper"
+    ]
+  },
+  "203.0.113.230": {
+    "indicator": "203.0.113.230",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 85,
+    "tags": [
+      "anonymizing-vps"
+    ]
+  },
+  "secure-docview.net": {
+    "indicator": "secure-docview.net",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 95,
+    "tags": [
+      "c2",
+      "loader"
+    ]
+  },
+  "wetransfer.com": {
+    "indicator": "wetransfer.com",
+    "type": "domain",
+    "verdict": "suspicious",
+    "score": 60,
+    "tags": [
+      "file-sharing",
+      "not-sanctioned"
+    ]
+  },
+  "203.0.113.45": {
+    "indicator": "203.0.113.45",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 92,
+    "tags": [
+      "password-spray",
+      "botnet"
+    ],
+    "first_seen": "2026-10-02"
+  },
+  "3dd985156b3b51273821ab8465e83ee64027072d85f42aa61dd07363e89635c9": {
+    "indicator": "3dd985156b3b51273821ab8465e83ee64027072d85f42aa61dd07363e89635c9",
+    "type": "sha256",
+    "verdict": "benign",
+    "score": 2,
+    "tags": [
+      "known-good",
+      "partner-template"
+    ]
+  },
+  "0fb9b03cbe3615a4ae385efa777b2975d396ba3cc395174a3c40112eb477b8e8": {
+    "indicator": "0fb9b03cbe3615a4ae385efa777b2975d396ba3cc395174a3c40112eb477b8e8",
+    "type": "sha256",
+    "verdict": "benign",
+    "score": 2,
+    "tags": [
+      "known-good",
+      "partner-template"
+    ]
+  },
+  "api-weather-feed.com": {
+    "indicator": "api-weather-feed.com",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 95,
+    "tags": [
+      "c2"
+    ]
+  },
+  "318c95eb687e990f3bd50e0ecc49cc56f80ef901e33d7b084cea73275ec59f38": {
+    "indicator": "318c95eb687e990f3bd50e0ecc49cc56f80ef901e33d7b084cea73275ec59f38",
+    "type": "sha256",
+    "verdict": "malicious",
+    "score": 90,
+    "tags": [
+      "macro-dropper"
+    ]
+  },
+  "6cca29bf27d30a3610b2a71ce2bdddc24ea6e813a1558cadce895fae5768608a": {
+    "indicator": "6cca29bf27d30a3610b2a71ce2bdddc24ea6e813a1558cadce895fae5768608a",
+    "type": "sha256",
+    "verdict": "benign",
+    "score": 2,
+    "tags": [
+      "known-good",
+      "partner-template"
+    ]
+  },
+  "203.0.113.201": {
+    "indicator": "203.0.113.201",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 85,
+    "tags": [
+      "anonymizing-vps"
+    ]
+  },
+  "203.0.113.102": {
+    "indicator": "203.0.113.102",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 92,
+    "tags": [
+      "password-spray",
+      "botnet"
+    ],
+    "first_seen": "2026-10-02"
+  },
+  "203.0.113.17": {
+    "indicator": "203.0.113.17",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 92,
+    "tags": [
+      "password-spray",
+      "botnet"
+    ],
+    "first_seen": "2026-10-02"
+  },
+  "docusign-esign.co": {
+    "indicator": "docusign-esign.co",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 88,
+    "tags": [
+      "phishing",
+      "lookalike"
+    ]
+  },
+  "12ec0253236bc2d9fbc292f7c9e465fbe0eadb581a6cbab76f5b981a8cd24744": {
+    "indicator": "12ec0253236bc2d9fbc292f7c9e465fbe0eadb581a6cbab76f5b981a8cd24744",
+    "type": "sha256",
+    "verdict": "malicious",
+    "score": 90,
+    "tags": [
+      "macro-dropper"
+    ]
+  },
+  "df7dc4a9b2bc8912e76e45d80b468f734265c2adc9123575a6ca9c3843990a2d": {
+    "indicator": "df7dc4a9b2bc8912e76e45d80b468f734265c2adc9123575a6ca9c3843990a2d",
+    "type": "sha256",
+    "verdict": "benign",
+    "score": 2,
+    "tags": [
+      "known-good",
+      "partner-template"
+    ]
+  },
+  "cdn-update-check.net": {
+    "indicator": "cdn-update-check.net",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 95,
+    "tags": [
+      "c2"
+    ]
+  },
+  "02bb7a0c0a006efffb9200676a0c78a84b2d8d7eafa39d3fff1ce4bcabd8facf": {
+    "indicator": "02bb7a0c0a006efffb9200676a0c78a84b2d8d7eafa39d3fff1ce4bcabd8facf",
+    "type": "sha256",
+    "verdict": "benign",
+    "score": 2,
+    "tags": [
+      "known-good",
+      "partner-template"
+    ]
+  },
+  "anaf-notificari.net": {
+    "indicator": "anaf-notificari.net",
+    "type": "domain",
+    "verdict": "malicious",
+    "score": 88,
+    "tags": [
+      "phishing",
+      "lookalike"
+    ]
+  },
+  "f2a262ba6081ee7f062733bddaf5fdd0e5adb948314930018ec127baaf864f4c": {
+    "indicator": "f2a262ba6081ee7f062733bddaf5fdd0e5adb948314930018ec127baaf864f4c",
+    "type": "sha256",
+    "verdict": "malicious",
+    "score": 90,
+    "tags": [
+      "macro-dropper"
+    ]
+  },
+  "203.0.113.140": {
+    "indicator": "203.0.113.140",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 92,
+    "tags": [
+      "password-spray",
+      "botnet"
+    ],
+    "first_seen": "2026-10-02"
+  },
+  "anonfiles-share.net": {
+    "indicator": "anonfiles-share.net",
+    "type": "domain",
+    "verdict": "suspicious",
+    "score": 60,
+    "tags": [
+      "file-sharing",
+      "not-sanctioned"
+    ]
+  },
+  "203.0.113.188": {
+    "indicator": "203.0.113.188",
+    "type": "ip",
+    "verdict": "malicious",
+    "score": 85,
+    "tags": [
+      "anonymizing-vps"
+    ]
+  }
+}

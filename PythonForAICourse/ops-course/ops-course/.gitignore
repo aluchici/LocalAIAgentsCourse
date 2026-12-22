@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+output/
+workspace/
+notebooks/**/workspace/
+solutions/**/workspace/
+certs/*key*.pem
+models/*.joblib
+models/all-MiniLM-L6-v2/
+.pytest_cache/

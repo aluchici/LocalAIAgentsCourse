@@ -1,0 +1,65 @@
+# CMDB export 2026-10-18 (manual edits by several teams)
+hostname,mgmt_ip,site,role,vendor,model,os_version,criticality,environment,owner_team,mgmt_subnet,pci_scope,last_patched,serial
+DC1-SRV-DB-05,10.10.0.35,dc1,server,generic,x86 VM,Ubuntu 24.04,critical,prod,systems,10.10.0.0/22,False,10/09/2026,LAB100545
+dc1-acc-01,10.10.0.17,dc1,access,cisco,C9200L-24P,IOS-XE 17.6.3,low,prod,network,10.10.0.0/22,N,2026-08-09,LAB100160
+dc2-dist-02,10.20.0.14,dc2,dist,arista,7050X3,EOS 4.30.5M,high,prod,network,10.20.0.0/22,False,2026-07-20,LAB102011
+dc2-rtr-02,10.20.0.30,dc2,router,cisco,C8300,IOS-XE 17.9.4,high,prod,network,10.20.0.0/22,False,2026-08-13,LAB102293
+dc2-fw-01,10.20.0.25,dc2,firewall,fortinet,FG-600F,FortiOS 7.4.3,High,prod,security,10.20.0.0/22,False,2026-05-08,LAB102194
+dc2-srv-mq-63,10.10.0.300,dc2,server,generic,x86 VM,Windows Server 2022,low,prod,systems,10.20.0.0/22,False,2026-08-31,LAB103458
+  br06-acc-02 ,10.106.0.14,br06,access,cisco,C9200L-24P,IOS-XE 17.6.3,medium,prod,network,10.106.0.0/24,False,2026-08-23,LAB104747
+dc1-srv-batch-67,10.10.0.97,dc1,server,generic,x86 VM,RHEL 8.8,medium,prod,systems,10.10.0.0/22,yes,2026-08-13,LAB101880
+dc1-acc-04,10.10.0.20,dc1,access,cisco,C9200L-24P,IOS-XE 17.6.3,low,prod,network,10.10.0.0/22,False,2026-09-18,LAB100194
+dc2-srv-db-34,10.20.0.64,dc2,server,generic,x86 VM,Windows Server 2022,critical,uat,systems,10.20.0.0/22,0,2026-09-25,LAB102909
+dc1-srv-jump-26,10.10.0.56,dc1,server,generic,x86 VM,RHEL 9.2,medium,prod,systems,10.10.0.0/22,False,21/09/2026,LAB101020
+BR03-SRV-APP-02,10.101.0.17 ,br03,server,generic,x86 VM,Ubuntu 22.04,medium,prod,systems,10.103.0.0/24,False,2026-09-01,LAB104138
+dc2-srv-ldap-05,10.20.0.35,dc2,server,generic,x86 VM,RHEL 8.8,low,prod,systems,10.20.0.0/22,True,2026-08-03,LAB102380
+dc2-srv-app-59,10.20.0.89,dc2,server,generic,x86 VM,Windows Server 2022,critical,prod,systems,10.20.0.0/22,True,2026-08-06,LAB103414
+dc2-srv-app-04,10.20.0.34,dc2,server,generic,x86 VM,RHEL 9.4,low,prod,systems,10.20.0.0/22,False,2026-07-02,LAB102370
+  br06-rtr-01 ,10.106.0.11,br06,router,cisco,ISR4451,IOS-XE 17.6.5,critical,prod,network,10.106.0.0/24,False,2026-10-03,LAB104710
+br01-srv-db-01,10.101.0.16,br01,server,generic,x86 VM,RHEL 9.2,high,prod,systems,10.101.0.0/24,False,2026-03-30,LAB103714
+dc1-fw-02,n/a,dc1,firewall,paloalto,PA-3420,PAN-OS 11.1.2,high,prod,security,10.10.0.0/22,True,2026-08-22,LAB100342
+DC2-SRV-MQ-43,10.20.0.73,dc2,server,generic,x86 VM,RHEL 9.2,medium,prod,systems,10.20.0.0/22,False,2026-10-05,LAB103079
+dc2-srv-batch-16,10.20.0.46,dc2,server,generic,x86 VM,Ubuntu 22.04,low,uat,systems,10.20.0.0/22,Y,2026-08-26,LAB102566
+dc2-srv-db-18,10.20.0.48,dc2,server,generic,x86 VM,RHEL 9.2,critical,prod,systems,10.20.0.0/22,True,2026-09-28,LAB102576
+dc1-rtr-02,10.10.0.30,dc1,router,cisco,ISR4451,IOS-XE 17.6.5,high,prod,network,10.10.0.0/22,False,2026-08-31,LAB100428
+br06-srv-db-01,10.106.0.16,br06,server,generic,x86 VM,RHEL 9.2,high,prod,systems,10.106.0.0/24,no,2026-09-28,LAB104766
+dc1-srv-jump-11,10.10.0.41,dc1,server,generic,x86 VM,Windows Server 2022,,prod,systems,10.10.0.0/22,True,2026-10-01,LAB100673
+dc2-srv-mq-67,10.20.0.97,dc2,server,generic,x86 VM,Ubuntu 24.04,low,prod,systems,10.20.0.0/22,False,2026-08-23,LAB103545
+  dc2-srv-mq-41 ,10.20.0.71,dc2,server,generic,x86 VM,RHEL 9.2,low,dev,systems,10.20.0.0/22,False,2026-09-06,LAB103025
+dc1-acc-05,10.10.0.21,dc1,access,cisco,C9300-48P,IOS-XE 17.9.4,medium,prod,network,10.10.0.0/22,False,2026-01-08,LAB100222
+BR03-FW-01,10.103.0.12,br03,firewall,paloalto,PA-3420,PAN-OS 11.1.2,critical,prod,security,10.103.0.0/24,Y,2026-08-25,LAB104050
+br06-srv-db-03,10.106.0.18,br06,server,generic,x86 VM,RHEL 9.2,critical,prod,systems,10.106.0.0/24,False,2026-10-12,LAB104806
+dc2-srv-jump-44,10.20.0.74,dc2,server,generic,x86 VM,Windows Server 2022,low,prod,systems,10.20.0.0/22,1,2026-09-07,LAB103105
+dc2-acc-01,10.20.0.17,dc2,access,cisco,C9200L-24P,IOS-XE 17.6.3,low,prod,network,10.20.0.0/22,no,2026-09-27,LAB102051
+BR05-SRV-LDAP-04,10.105.0.19,br05,server,generic,x86 VM,Ubuntu 22.04,high,prod,systems,10.105.0.0/24,yes,2026-09-01,LAB104672
+dc1-srv-web-06,10.10.0.36,dc1,server,generic,x86 VM,RHEL 9.4,critical,prod,systems,10.10.0.0/22,False,2026-07-19,LAB100550
+br01-acc-01,10.101.0.13,br01,access,cisco,C9300-48P,IOS-XE 17.6.5,low,prod,network,10.101.0.0/24,no,2026-09-06,LAB103663
+dc1-rtr-01,10.10.0.29,dc1,router,cisco,ISR4451,IOS-XE 17.6.5,critical,prod,network,10.10.0.0/22,False,2026-08-06,LAB100421
+dc1-srv-mon-50,10.10.0.80,dc1,server,generic,x86 VM,RHEL 9.2,critical,prod,systems,10.10.0.0/22,False,2026-09-03,LAB101505
+br02-acc-01,10.102.0.13,br02,access,cisco,C9200L-24P,IOS-XE 17.6.3,medium,prod,network,10.102.0.0/24,False,2026-10-09,LAB103895
+dc1-srv-batch-36,10.10.0.66,dc1,server,generic,x86 VM,Ubuntu 22.04,Medium,prod,systems,10.10.0.0/22,True,2026-10-13,LAB101224
+  dc1-srv-ldap-60 ,10.10.0.90,dc1,server,generic,x86 VM,RHEL 9.4,medium,prod,systems,10.10.0.0/22,True,21/07/2026,LAB101720
+dc2-srv-ldap-66,10.20.0.96,dc2,server,generic,x86 VM,RHEL 9.2,high,prod,systems,10.20.0.0/22,True,2026-09-10,LAB103542
+br05-srv-app-03,10.105.0.18,br05,server,generic,x86 VM,Ubuntu 22.04,medium,uat,systems,10.105.0.0/24,False,2026-09-16,LAB104633
+  dc2-srv-mq-03 ,10.20.0.33,dc2,server,generic,x86 VM,Ubuntu 22.04,critical,prod,systems,10.20.0.0/22,1,2026-07-12,LAB102358
+br05-fw-01,10.105.0.12,br05,firewall,fortinet,FG-600F,FortiOS 7.4.3,critical,prod,security,10.105.0.0/24,False,2026-06-15,LAB104491
+dc1-lb-01,10.10.0.27,dc1,loadbalancer,f5,BIG-IP i5800,TMOS 17.1.1,high,prod,network,10.10.0.0/22,False,2026-09-08,LAB100362
+dc2-srv-ldap-47,10.20.0.77,dc2,server,generic,x86 VM,RHEL 9.4,high,prod,systems,10.20.0.0/22,True,2026-06-09,LAB103148
+dc1-srv-mon-47,10.10.0.77,dc1,server,generic,x86 VM,Windows Server 2022,high,prod,systems,10.10.0.0/22,True,16/06/2026,LAB101432
+DC2-SRV-APP-56,10.20.0.86,dc2,server,generic,x86 VM,RHEL 9.4,critical,prod,systems,10.20.0.0/22,0,2026-06-18,LAB103347
+dc1-srv-mon-19,10.10.0.49,dc1,server,generic,x86 VM,RHEL 9.4,low,prod,systems,10.10.0.0/22,False,2026-05-06,LAB100899
+dc2-srv-app-30,10.20.0.60,dc2,server,generic,x86 VM,RHEL 8.8,medium,prod,systems,10.20.0.0/22,True,2026-10-08,LAB102845
+dc1-srv-jump-41,10.10.0.71,dc1,server,generic,x86 VM,RHEL 9.4,critical,prod,systems,10.10.0.0/22,False,2026-09-04,LAB101349
+br03-acc-03,10.103.0.15,br03,access,cisco,C9300-48P,IOS-XE 17.9.4,low,prod,network,10.103.0.0/24,False,2025-07-13,LAB104111
+br01-srv-db-02,10.101.0.17,br01,server,generic,x86 VM,Ubuntu 24.04,critical,prod,systems,10.101.0.0/24,Y,2026-10-03,LAB103731
+br03-srv-db-03,10.103.0.18,br03,server,generic,x86 VM,RHEL 9.4,critical,prod,systems,10.103.0.0/24,False,,LAB104157
+br02-acc-02,10.102.0.14,br02,access,cisco,C9200L-24P,IOS-XE 17.6.3,medium,prod,network,10.102.0.0/24,True,2026-09-21,LAB103906
+br05-acc-03,10.105.0.15,br05,access,cisco,C9300-48P,IOS-XE 17.6.5,medium,prod,network,10.105.0.0/24,False,2026-07-24,LAB104556
+br03-srv-web-05,10.103.0.20,br03,server,generic,x86 VM,Windows Server 2022,critical,prod,systems,10.103.0.0/24,N,2026-09-20,LAB104214
+dc2-srv-app-06,10.20.0.36,dc2,server,generic,x86 VM,RHEL 9.2,high,prod,systems,10.20.0.0/22,False,2026-09-30,LAB102386
+br04-srv-batch-05,10.104.0.20,br04,server,generic,x86 VM,RHEL 9.4,medium,prod,systems,10.104.0.0/24,yes,2026-09-16,LAB104454
+dc1-srv-mq-54,10.10.0.84,dc1,server,generic,x86 VM,RHEL 8.8,medium,prod,systems,10.10.0.0/22,False,2026-09-11,LAB101570
+dc2-srv-batch-27,10.20.0.57,dc2,server,generic,x86 VM,Windows Server 2022,medium,prod,systems,10.20.0.0/22,N,2026-09-11,LAB102798
+dc2-rtr-02,10.20.0.30,dc2,router,cisco,C8300,IOS-XE 17.9.4,high,prod,network,10.20.0.0/22,False,2026-08-13,LAB102293
+dc1-acc-04,10.10.0.20,dc1,access,cisco,C9200L-24P,IOS-XE 17.6.3,low,prod,network,10.10.0.0/22,False,2026-09-18,LAB100194
+TOTAL,62 rows,,,,,,,,,,,,
